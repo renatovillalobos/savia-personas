@@ -3,189 +3,55 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Savia Personas · Formación y desarrollo de personas</title>
-<meta name="description" content="Savia Personas: formación in company, liderazgo y desarrollo de equipos. Crecer, capa a capa.">
+<title>Savia Personas · Muy pronto</title>
+<meta name="description" content="Savia Personas: formación y desarrollo de personas. Crecer, capa a capa. Muy pronto.">
+<meta name="theme-color" content="#E7DDF0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 120 120%27 fill=%27none%27%3E%3Ccircle cx=%2760%27 cy=%2760%27 r=%2754%27 stroke=%27%23B9A2CB%27 stroke-width=%277%27/%3E%3Ccircle cx=%2766%27 cy=%2756%27 r=%2740%27 stroke=%27%2333233A%27 stroke-width=%276%27/%3E%3Ccircle cx=%2771%27 cy=%2753%27 r=%2726%27 stroke=%27%23B9A2CB%27 stroke-width=%276%27/%3E%3Ccircle cx=%2775%27 cy=%2751%27 r=%2712%27 fill=%27%23C9E27E%27/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-body{margin:0}
-a{color:#6B4A75}a:hover{color:#33233A}
-h1,h2,h3{letter-spacing:-0.025em}
+  :root{--lavanda:#E7DDF0;--lila:#B9A2CB;--lima:#C9E27E;--blanco:#F7F4F9;--ciruela:#33233A;--malva:#6B4A75}
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ciruela);
+    background:var(--lavanda);
+    display:flex;flex-direction:column;min-height:100vh;overflow-x:hidden;
+  }
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:48px 24px;position:relative}
+  .rings{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+  .rings span{position:absolute;border-radius:50%;border:1.5px solid var(--lila);opacity:.45;animation:grow 9s ease-out infinite}
+  .rings span:nth-child(1){width:40vmin;height:40vmin;animation-delay:0s}
+  .rings span:nth-child(2){width:40vmin;height:40vmin;animation-delay:3s}
+  .rings span:nth-child(3){width:40vmin;height:40vmin;animation-delay:6s}
+  @keyframes grow{from{transform:scale(.6);opacity:.55}to{transform:scale(2.6);opacity:0}}
+  @media (prefers-reduced-motion:reduce){.rings span{animation:none;opacity:.25}.rings span:nth-child(2){transform:scale(1.6)}.rings span:nth-child(3){transform:scale(2.2)}}
+  .card{position:relative;text-align:center;max-width:560px}
+  .logo{display:inline-flex;align-items:center;gap:14px;margin-bottom:40px}
+  .logo svg{width:64px;height:64px}
+  .word{display:flex;flex-direction:column;align-items:flex-start;line-height:1}
+  .word b{font-weight:700;font-size:40px;letter-spacing:-.035em}
+  .word small{font-weight:500;font-size:15px;letter-spacing:.02em;color:var(--malva);margin-top:4px}
+  .pill{display:inline-block;background:var(--lima);color:var(--ciruela);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:7px 14px;border-radius:999px;margin-bottom:22px}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1.05;letter-spacing:-.035em;margin:0 0 18px;font-weight:700}
+  p{font-size:18px;line-height:1.6;color:var(--malva);margin:0 auto;max-width:440px}
+  footer{text-align:center;padding:24px;font-size:14px;color:var(--malva)}
 </style>
 </head>
 <body>
-<div style="background: #F7F4F9; color: #33233A; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 17px; line-height: 1.6">
-
-  <div style="background: #E7DDF0">
-    <header style="max-width: 1200px; margin: 0 auto; padding: 22px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; box-sizing: border-box">
-      <a href="#inicio" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #33233A">
-        <svg width="38" height="38" viewBox="0 0 120 120" aria-hidden="true" fill="none"><circle cx="60" cy="60" r="54" stroke="#B9A2CB" stroke-width="7"/><circle cx="66" cy="56" r="40" stroke="#33233A" stroke-width="6"/><circle cx="71" cy="53" r="26" stroke="#B9A2CB" stroke-width="6"/><circle cx="75" cy="51" r="12" fill="#C9E27E"/></svg>
-        <span style="display: flex; flex-direction: column; line-height: 1"><span style="font-weight: 700; font-size: 24px; letter-spacing: -0.03em">savia</span><span style="font-weight: 500; font-size: 12px; color: #6B4A75">personas</span></span>
-      </a>
-      <nav style="display: flex; flex-wrap: wrap; gap: 8px 26px; align-items: center; font-size: 15px; font-weight: 500">
-        <a href="#servicios" style="color: #33233A; text-decoration: none">Servicios</a>
-        <a href="#metodo" style="color: #33233A; text-decoration: none">Cómo trabajo</a>
-        <a href="#sobre" style="color: #33233A; text-decoration: none">Sobre mí</a>
-        <a href="#recursos" style="color: #33233A; text-decoration: none">Recursos</a>
-        <a href="#contacto" style="background: #33233A; color: #F7F4F9; text-decoration: none; padding: 11px 20px; border-radius: 999px; font-weight: 600">Hablemos</a>
-      </nav>
-    </header>
-
-    <section id="inicio" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 96px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; box-sizing: border-box">
-      <div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
-        <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #6B4A75">Formación vivencial para empresas</p>
-        <h1 style="margin: 0; font-size: clamp(48px, 6.4vw, 84px); line-height: .98; font-weight: 700">Crecer, capa a capa.</h1>
-        <p style="margin: 0; font-size: 20px; max-width: 32em">Diseño e imparto programas de liderazgo y desarrollo de equipos a medida. Experiencias que tu gente vive, recuerda y aplica el lunes.</p>
-        <div style="display: flex; flex-wrap: wrap; gap: 12px">
-          <a href="#contacto" style="background: #C9E27E; color: #33233A; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Cuéntame tu reto</a>
-          <a href="#servicios" style="border: 1.5px solid #33233A; color: #33233A; text-decoration: none; padding: 15px 27px; border-radius: 999px; font-weight: 600">Ver servicios</a>
-        </div>
-      </div>
-      <div style="flex: 1 1 340px; min-width: 0; max-width: 460px; position: relative; aspect-ratio: 1">
-        <svg viewBox="0 0 120 120" aria-hidden="true" fill="none" style="position: absolute; inset: 0; width: 100%; height: 100%"><circle cx="60" cy="60" r="58" stroke="#B9A2CB" stroke-width="1"/><circle cx="64" cy="57" r="50" stroke="#B9A2CB" stroke-width="1"/></svg>
-        <div data-picture-slot style="position: absolute; left: 16%; top: 12%; width: 72%; aspect-ratio: 1; border-radius: 50%; background: #D9CCE6; display: flex; align-items: center; justify-content: center; font-size: 15px; color: #33233A">Foto de Ainara en un taller</div>
-        <div style="position: absolute; right: 4%; top: 14%; width: 15%; aspect-ratio: 1; border-radius: 50%; background: #C9E27E"></div>
-      </div>
-    </section>
+<main>
+  <div class="rings" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="card">
+    <div class="logo" role="img" aria-label="Savia Personas">
+      <svg viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="54" stroke="#B9A2CB" stroke-width="7"/><circle cx="66" cy="56" r="40" stroke="#33233A" stroke-width="6"/><circle cx="71" cy="53" r="26" stroke="#B9A2CB" stroke-width="6"/><circle cx="75" cy="51" r="12" fill="#C9E27E"/></svg>
+      <span class="word"><b>savia</b><small>personas</small></span>
+    </div>
+    <div><span class="pill">Muy pronto</span></div>
+    <h1>Crecer, capa a capa.</h1>
+    <p>Estamos preparando nuestra web. Formación y desarrollo de personas y equipos, muy pronto aquí.</p>
   </div>
-
-  <section style="background: #33233A; color: #F7F4F9; padding: 72px 24px">
-    <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 32px; align-items: start">
-      <h2 style="margin: 0; font-size: 38px; line-height: 1.1">¿Te suena?</h2>
-      <p style="margin: 0; border-top: 3px solid #C9E27E; padding-top: 16px">"Hicimos una formación y a la semana nadie se acordaba."</p>
-      <p style="margin: 0; border-top: 3px solid #C9E27E; padding-top: 16px">"Tenemos buenos técnicos que ahora lideran equipos y nadie les ha enseñado cómo."</p>
-      <p style="margin: 0; border-top: 3px solid #C9E27E; padding-top: 16px">"El equipo trabaja, pero no colabora. Cada uno va a lo suyo."</p>
-    </div>
-  </section>
-
-  <section id="servicios" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; box-sizing: border-box; display: flex; flex-direction: column; gap: 40px">
-    <div style="display: flex; flex-direction: column; gap: 12px; max-width: 40em">
-      <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #6B4A75">Servicios</p>
-      <h2 style="margin: 0; font-size: 46px; line-height: 1.05">Tres formas de crecer</h2>
-      <p style="margin: 0">Cada programa se diseña desde cero para tu empresa, tu gente y tu momento.</p>
-    </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px">
-      <article style="background: #FFFFFF; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" fill="none"><circle cx="26" cy="26" r="23" stroke="#B9A2CB" stroke-width="3"/><circle cx="29" cy="23" r="9" fill="#C9E27E"/></svg>
-        <h3 style="margin: 0; font-size: 26px">Liderazgo</h3>
-        <p style="margin: 0">Para mandos nuevos y con experiencia: autoconocimiento, comunicación, feedback y gestión de personas. En grupo o con coaching individual.</p>
-        <a href="#contacto" style="margin-top: auto; font-weight: 600; text-decoration: none">Formación de liderazgo →</a>
-      </article>
-      <article style="background: #FFFFFF; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" fill="none"><circle cx="26" cy="26" r="23" stroke="#B9A2CB" stroke-width="3"/><circle cx="28" cy="24" r="14" stroke="#33233A" stroke-width="3"/><circle cx="30" cy="22" r="6" fill="#C9E27E"/></svg>
-        <h3 style="margin: 0; font-size: 26px">Equipos</h3>
-        <p style="margin: 0">Talleres vivenciales de cohesión, confianza y colaboración. Dinámicas y retos para entender cómo funciona el equipo y mejorarlo.</p>
-        <a href="#contacto" style="margin-top: auto; font-weight: 600; text-decoration: none">Desarrollo de equipos →</a>
-      </article>
-      <article style="background: #FFFFFF; border-radius: 28px; padding: 34px; display: flex; flex-direction: column; gap: 14px">
-        <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" fill="none"><circle cx="26" cy="26" r="23" stroke="#B9A2CB" stroke-width="3"/><circle cx="28" cy="24" r="16" stroke="#33233A" stroke-width="3"/><circle cx="30" cy="22" r="9" stroke="#B9A2CB" stroke-width="3"/><circle cx="31" cy="21" r="4" fill="#C9E27E"/></svg>
-        <h3 style="margin: 0; font-size: 26px">Cultura y cambio</h3>
-        <p style="margin: 0">Acompañamiento cuando la empresa cambia: nuevos valores, nuevas formas de trabajar, aprendizaje continuo. Jornadas, programas y seguimiento.</p>
-        <a href="#contacto" style="margin-top: auto; font-weight: 600; text-decoration: none">Cultura y cambio →</a>
-      </article>
-    </div>
-    <div style="display: flex; flex-wrap: wrap; gap: 10px">
-      <span style="background: #E7DDF0; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 500">Talleres de medio día</span>
-      <span style="background: #E7DDF0; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 500">Programas de varias sesiones</span>
-      <span style="background: #E7DDF0; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 500">Coaching 1:1</span>
-      <span style="background: #E7DDF0; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 500">Jornadas y convenciones</span>
-      <span style="background: #E7DDF0; padding: 8px 16px; border-radius: 999px; font-size: 15px; font-weight: 500">Presencial u online</span>
-    </div>
-  </section>
-
-  <section id="metodo" style="background: #FFFFFF; padding: 96px 24px">
-    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
-      <div style="display: flex; flex-direction: column; gap: 12px; max-width: 40em">
-        <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #6B4A75">Cómo trabajo</p>
-        <h2 style="margin: 0; font-size: 46px; line-height: 1.05">Cuatro capas, un proceso</h2>
-      </div>
-      <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px">
-        <li style="display: flex; flex-direction: column; gap: 12px">
-          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" fill="none"><circle cx="32" cy="32" r="8" fill="#C9E27E"/></svg>
-          <h3 style="margin: 0; font-size: 24px">1. Escuchar</h3>
-          <p style="margin: 0">Hablo con quien pide la formación y con quien la va a vivir. Entiendo el reto real.</p>
-        </li>
-        <li style="display: flex; flex-direction: column; gap: 12px">
-          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" fill="none"><circle cx="32" cy="32" r="16" stroke="#B9A2CB" stroke-width="3"/><circle cx="34" cy="30" r="8" fill="#C9E27E"/></svg>
-          <h3 style="margin: 0; font-size: 24px">2. Diseñar</h3>
-          <p style="margin: 0">Creo un programa a medida, con objetivos claros y dinámicas pensadas para tu equipo.</p>
-        </li>
-        <li style="display: flex; flex-direction: column; gap: 12px">
-          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" fill="none"><circle cx="32" cy="32" r="23" stroke="#33233A" stroke-width="3"/><circle cx="34" cy="30" r="15" stroke="#B9A2CB" stroke-width="3"/><circle cx="36" cy="29" r="7" fill="#C9E27E"/></svg>
-          <h3 style="margin: 0; font-size: 24px">3. Vivir</h3>
-          <p style="margin: 0">Lo imparto yo. Sesiones prácticas donde se aprende haciendo, no escuchando.</p>
-        </li>
-        <li style="display: flex; flex-direction: column; gap: 12px">
-          <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true" fill="none"><circle cx="32" cy="32" r="30" stroke="#B9A2CB" stroke-width="3"/><circle cx="34" cy="30" r="22" stroke="#33233A" stroke-width="3"/><circle cx="36" cy="29" r="14" stroke="#B9A2CB" stroke-width="3"/><circle cx="37" cy="28" r="6" fill="#C9E27E"/></svg>
-          <h3 style="margin: 0; font-size: 24px">4. Medir</h3>
-          <p style="margin: 0">Valoración de participantes y seguimiento con la empresa para ver qué ha cambiado.</p>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="sobre" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center; box-sizing: border-box">
-    <div data-picture-slot style="flex: 1 1 300px; max-width: 400px; aspect-ratio: 1; border-radius: 50%; background: #E7DDF0; display: flex; align-items: center; justify-content: center; font-size: 15px; color: #33233A">Retrato de Ainara</div>
-    <div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-      <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #6B4A75">Sobre mí</p>
-      <h2 style="margin: 0; font-size: 46px; line-height: 1.05">Hola, soy Ainara</h2>
-      <p style="margin: 0">Llevo [AÑOS] años diseñando e impartiendo formación de liderazgo y equipos para empresas como [CLIENTES O SECTORES]. He facilitado [Nº] talleres con [Nº] participantes.</p>
-      <p style="margin: 0">Creé Savia Personas para trabajar como más me gusta: cerca de cada cliente, diseñando cada programa y estando en la sala cuando ocurre.</p>
-      <p style="margin: 0; font-size: 15px; color: #5A4462">Certificaciones: [COACHING, FACILITACIÓN, HERRAMIENTAS QUE TENGA]</p>
-    </div>
-  </section>
-
-  <section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 24px">
-    <div style="background: #E7DDF0; border-radius: 28px; padding: 44px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 36px">
-      <blockquote style="margin: 0; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.4">"[TESTIMONIO REAL DE UN CLIENTE]"</p><footer style="font-size: 15px; color: #5A4462">[Nombre], [cargo], [empresa]</footer></blockquote>
-      <blockquote style="margin: 0; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; font-size: 22px; line-height: 1.4">"[TESTIMONIO REAL DE UN PARTICIPANTE]"</p><footer style="font-size: 15px; color: #5A4462">[Nombre], [cargo], [empresa]</footer></blockquote>
-    </div>
-    <p style="margin: 0; font-size: 15px; color: #5A4462; text-align: center">[LOGOS DE CLIENTES, cuando haya permiso para mostrarlos]</p>
-  </section>
-
-  <section id="recursos" style="background: #FFFFFF; padding: 96px 24px">
-    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
-      <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: end; justify-content: space-between">
-        <div style="display: flex; flex-direction: column; gap: 12px">
-          <p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: #6B4A75">Recursos</p>
-          <h2 style="margin: 0; font-size: 46px; line-height: 1.05">Ideas para líderes y equipos</h2>
-        </div>
-        <a href="#recursos" style="font-weight: 600; text-decoration: none">Ver todos los artículos →</a>
-      </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
-        <a href="#recursos" style="background: #F7F4F9; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #33233A"><span style="font-size: 13px; font-weight: 600; color: #6B4A75">Liderazgo</span><span style="font-weight: 700; font-size: 21px; line-height: 1.3">Cómo dar feedback a tu equipo sin que suene a bronca</span></a>
-        <a href="#recursos" style="background: #F7F4F9; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #33233A"><span style="font-size: 13px; font-weight: 600; color: #6B4A75">Mandos nuevos</span><span style="font-weight: 700; font-size: 21px; line-height: 1.3">Tu mejor técnico ahora lidera un equipo. ¿Y ahora qué?</span></a>
-        <a href="#recursos" style="background: #F7F4F9; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: #33233A"><span style="font-size: 13px; font-weight: 600; color: #6B4A75">Equipos</span><span style="font-weight: 700; font-size: 21px; line-height: 1.3">5 señales de que tu equipo necesita un taller de cohesión</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section id="contacto" style="background: #E7DDF0; padding: 96px 24px">
-    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px">
-      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-        <h2 style="margin: 0; font-size: 52px; line-height: 1.02">¿Hablamos?</h2>
-        <p style="margin: 0; font-size: 19px">Cuéntame qué está pasando en tu equipo. Te respondo en 48 horas con una primera idea.</p>
-        <p style="margin: 0">[EMAIL]@saviapersonas.com<br>[TELÉFONO]</p>
-      </div>
-      <form style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px; background: #FFFFFF; border-radius: 28px; padding: 32px; box-sizing: border-box">
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Nombre<input type="text" style="font: inherit; font-weight: 400; padding: 14px; border-radius: 12px; border: 1.5px solid #D9CCE6; background: #F7F4F9"></label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">Email de empresa<input type="email" style="font: inherit; font-weight: 400; padding: 14px; border-radius: 12px; border: 1.5px solid #D9CCE6; background: #F7F4F9"></label>
-        <label style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; font-weight: 500">¿Qué reto tenéis?<textarea rows="4" style="font: inherit; font-weight: 400; padding: 14px; border-radius: 12px; border: 1.5px solid #D9CCE6; background: #F7F4F9"></textarea></label>
-        <button type="button" style="align-self: flex-start; background: #C9E27E; color: #33233A; border: 0; padding: 16px 28px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer">Enviar</button>
-      </form>
-    </div>
-  </section>
-
-  <footer style="background: #33233A; color: #E7DDF0; padding: 40px 24px">
-    <div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center; font-size: 14px">
-      <span style="display: flex; align-items: center; gap: 10px">
-        <svg width="28" height="28" viewBox="0 0 120 120" aria-hidden="true" fill="none"><circle cx="60" cy="60" r="54" stroke="#B9A2CB" stroke-width="8"/><circle cx="66" cy="56" r="40" stroke="#F7F4F9" stroke-width="7"/><circle cx="71" cy="53" r="26" stroke="#B9A2CB" stroke-width="7"/><circle cx="75" cy="51" r="12" fill="#C9E27E"/></svg>
-        © 2027 Savia Personas · Ainara [Apellido]
-      </span>
-      <span>Aviso legal · Privacidad · Cookies · LinkedIn</span>
-    </div>
-  </footer>
-</div>
+</main>
+<footer>© Savia Personas</footer>
 </body>
 </html>

@@ -1,5 +1,8 @@
 # Savia Personas — web
 
-Página web de Savia Personas (formación y desarrollo de personas). Un solo archivo: `index.html`.
+Dos ramas:
 
-Para publicarla gratis con GitHub Pages: Settings → Pages → Branch `main`, carpeta `/ (root)`.
+- **`main` → live** (saviapersonas.com). Ahora mismo: página "Muy pronto".
+- **`dev` → desarrollo**. La web completa en la que trabajamos. Vercel crea una URL de preview para cada cambio.
+
+Para publicar la web completa: unir `dev` en `main` (pull request dev → main).
