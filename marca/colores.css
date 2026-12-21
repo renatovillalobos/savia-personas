@@ -1,5 +1,5 @@
 /* Savia Personas · tokens de color
-   Opción activa: C (crema). A y B guardadas por si volvemos a ellas.
+   Opción activa: B (blanco lila). A y C guardadas por si volvemos a ellas.
    Para cambiar de opción, pon la clase en <body>: theme-a, theme-b o theme-c. */
 
 :root {
@@ -12,10 +12,10 @@
   --savia-blanco-lila: #F7F4F9;
 }
 
-/* C · Crema (activa) */
-:root, .theme-c {
+/* C · Crema */
+.theme-c {
   --bg:        #FAF8F3; /* fondo de página */
-  --bg-alt:    #F1ECE1; /* cabecera, tarjetas, secciones alternas */
+  --bg-alt:    #F4F0E8; /* etiquetas, recuadros pequeños */
   --line:      #E6DFD0; /* bordes, anillos de fondo */
   --text:      #2B2530; /* texto principal */
   --text-soft: #6E6573; /* texto secundario */
@@ -34,8 +34,8 @@
   --dark:      var(--savia-ciruela);
 }
 
-/* B · Blanco lila */
-.theme-b {
+/* B · Blanco lila (activa) */
+:root, .theme-b {
   --bg:        #F7F4F9;
   --bg-alt:    #EFE9F4;
   --line:      #D9CCE6;
