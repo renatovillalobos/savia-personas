@@ -1,0 +1,46 @@
+/* Savia Personas · tokens de color
+   Opción activa: C (crema). A y B guardadas por si volvemos a ellas.
+   Para cambiar de opción, pon la clase en <body>: theme-a, theme-b o theme-c. */
+
+:root {
+  /* Marca (igual en todas las opciones) */
+  --savia-lila:     #B9A2CB; /* anillos del logo */
+  --savia-lima:     #C9E27E; /* punto del logo, botones, etiquetas */
+  --savia-ciruela:  #33233A; /* texto oscuro, franjas oscuras, anillo central */
+  --savia-malva:    #6B4A75; /* acentos de texto ("personas", enlaces) */
+  --savia-lavanda:  #E7DDF0;
+  --savia-blanco-lila: #F7F4F9;
+}
+
+/* C · Crema (activa) */
+:root, .theme-c {
+  --bg:        #FAF8F3; /* fondo de página */
+  --bg-alt:    #F1ECE1; /* cabecera, tarjetas, secciones alternas */
+  --line:      #E6DFD0; /* bordes, anillos de fondo */
+  --text:      #2B2530; /* texto principal */
+  --text-soft: #6E6573; /* texto secundario */
+  --accent:    var(--savia-lima);
+  --dark:      var(--savia-ciruela);
+}
+
+/* A · Lavanda */
+.theme-a {
+  --bg:        #F7F4F9;
+  --bg-alt:    #E7DDF0;
+  --line:      #D9CCE6;
+  --text:      #33233A;
+  --text-soft: #6B4A75;
+  --accent:    var(--savia-lima);
+  --dark:      var(--savia-ciruela);
+}
+
+/* B · Blanco lila */
+.theme-b {
+  --bg:        #F7F4F9;
+  --bg-alt:    #EFE9F4;
+  --line:      #D9CCE6;
+  --text:      #33233A;
+  --text-soft: #6B4A75;
+  --accent:    var(--savia-lima);
+  --dark:      var(--savia-ciruela);
+}
